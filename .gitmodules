@@ -1,0 +1,6 @@
+[submodule "estudiantes/alumno1"]
+	path = estudiantes/alumno1
+	url = https://github.com/lucasbarreiroe/test-alumno1.git
+[submodule "estudiantes/alumno2"]
+	path = estudiantes/alumno2
+	url = https://github.com/lucasbarreiroe/test-alumno2.git
